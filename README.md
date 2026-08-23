@@ -1,5 +1,7 @@
 # AI Security Manuals
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21764043.svg)](https://doi.org/10.5281/zenodo.21764043)
+
 A free, practical, multilingual collection covering artificial intelligence security, governance, risk, compliance, cloud security, authorized cybersecurity testing, and digital forensics.
 
 ## Author
