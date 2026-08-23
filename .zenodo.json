@@ -1,0 +1,23 @@
+{
+  "creators": [
+    {
+      "name": "Leiva, Alberto"
+    }
+  ],
+  "title": "AI Security Manuals: Multilingual AI Governance, Risk, Cloud Security, and Digital Forensics Reference Collection",
+  "access_right": "open",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "license": "cc-by-nc-sa-4.0",
+  "keywords": [
+    "AI security",
+    "AI governance",
+    "AI risk management",
+    "ISO/IEC 42001",
+    "cloud AI security",
+    "digital forensics",
+    "cybersecurity education",
+    "multilingual education"
+  ],
+  "description": "A practical multilingual educational collection covering AI governance, risk management, cloud AI security, digital forensics, and AI management systems. The collection includes eight manual families in English, neutral Latin American Spanish, and Brazilian Portuguese, with searchable PDF and editable DOCX editions. Author: Alberto “Al” Leiva. AI-assisted editorial and technical support: OpenAI Codex."
+}
