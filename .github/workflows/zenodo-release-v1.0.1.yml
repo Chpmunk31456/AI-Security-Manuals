@@ -1,0 +1,36 @@
+name: One-time Zenodo release v1.0.1
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/zenodo-release-v1.0.1.yml
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TARGET: ${{ github.event.before }}
+        run: |
+          if gh release view v1.0.1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release v1.0.1 already exists."
+            exit 0
+          fi
+          gh release create v1.0.1 \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$RELEASE_TARGET" \
+            --title "AI Security Manuals v1.0.1 — Zenodo Archival Release" \
+            --notes "Zenodo archival patch release of the multilingual AI Security Manuals.
+
+          The manual content is unchanged from Version 1.0. This patch release creates a new GitHub release event after Zenodo preservation was enabled so the repository is registered with the Zenodo GitHub integration. The archive includes English, neutral Latin American Spanish, and Brazilian Portuguese editions.
+
+          Author: Alberto (Al) Leiva
+          License: CC BY-NC-SA 4.0" \
+            --latest
+          gh release view v1.0.1 --repo "$GITHUB_REPOSITORY"
